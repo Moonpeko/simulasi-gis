@@ -1,0 +1,9 @@
+nama,kabupaten,kategori,status,lat,lng,deskripsi
+Gardu Induk Bangkalan,Bangkalan,Gardu Induk,Normal,-7.0455,112.7351,Data uji upload CSV wilayah Bangkalan
+Gardu Distribusi Socah GD-02,Bangkalan,Gardu Distribusi,Pemeliharaan,-7.0772,112.7034,Data uji pemeliharaan rutin
+Gardu Distribusi Sampang GD-05,Sampang,Gardu Distribusi,Gangguan,-7.1904,113.2498,Data uji laporan gangguan Sampang
+Penyulang JTM Camplong,Sampang,JTM / Penyulang,Normal,-7.2115,113.3182,Data uji penyulang koridor selatan
+Kantor ULP Pamekasan,Pamekasan,Kantor / ULP,Normal,-7.1614,113.4825,Data uji titik pusat Pamekasan
+Gardu Distribusi Larangan GD-09,Pamekasan,Gardu Distribusi,Simulasi,-7.1475,113.5410,Data uji titik simulasi Larangan
+Gardu Induk Sumenep,Sumenep,Gardu Induk,Normal,-7.0112,113.8615,Data uji titik Gardu Induk Sumenep
+Gardu Distribusi Saronggi GD-11,Sumenep,Gardu Distribusi,Pemeliharaan,-7.0731,113.8294,Data uji jadwal pemeliharaan Saronggi
